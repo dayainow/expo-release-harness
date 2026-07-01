@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Today Library",
+    "slug": "today-library",
+    "version": "1.4.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/example-project-id"
+    },
+    "ios": {
+      "bundleIdentifier": "com.dayainow.todaylibrary"
+    },
+    "android": {
+      "package": "com.dayainow.todaylibrary"
+    }
+  }
+}

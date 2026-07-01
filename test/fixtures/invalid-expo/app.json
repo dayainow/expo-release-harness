@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Broken App",
+    "slug": "broken-app",
+    "updates": {
+      "url": "https://u.expo.dev/example-project-id"
+    },
+    "ios": {},
+    "android": {}
+  }
+}

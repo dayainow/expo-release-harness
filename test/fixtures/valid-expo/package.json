@@ -1,0 +1,9 @@
+{
+  "name": "valid-expo-fixture",
+  "version": "1.0.0",
+  "scripts": {
+    "release:check": "expo-release-harness",
+    "eas:build": "eas build --profile production --platform all",
+    "eas:submit": "eas submit --profile production --platform all"
+  }
+}

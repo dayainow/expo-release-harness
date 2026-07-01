@@ -1,0 +1,44 @@
+{
+  "name": "expo-release-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Expo/EAS release readiness harness for build, OTA update, and store submission checks",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "expo-release-harness": "./bin/expo-release-harness.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "templates",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "check": "npm run build && node bin/expo-release-harness.mjs --root test/fixtures/valid-expo --profile production",
+    "test": "npm run build && node test/run-tests.mjs"
+  },
+  "keywords": [
+    "expo",
+    "eas",
+    "release",
+    "ota",
+    "react-native",
+    "harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dayainow/expo-release-harness.git"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": "^18 || ^20 || >=22"
+  },
+  "license": "MIT"
+}
